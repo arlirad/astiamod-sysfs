@@ -1,0 +1,5 @@
+name: sysfs
+load: sysfs.km
+autoload: false
+provides:
+  - fs:sysfs
